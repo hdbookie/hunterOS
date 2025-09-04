@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dev-activation-fitness-coach-a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+    "user_id": "a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11",
+    "agent_id": "fitness-coach",
+    "agent_name": "Fitness Coach",
+    "agent_type": "system",
+    "is_active": true,
+    "activated_at": "2025-09-03T10:48:21.411720",
+    "priority": 5,
+    "reason": "Manual activation"
+  },
+  {
+    "id": "dev-activation-fitness-coach-4dd85cca-cbab-4883-b278-c860708fcef7",
+    "user_id": "4dd85cca-cbab-4883-b278-c860708fcef7",
+    "agent_id": "fitness-coach",
+    "agent_name": "Fitness Coach",
+    "agent_type": "system",
+    "is_active": true,
+    "activated_at": "2025-09-03T10:49:15.422415",
+    "priority": 5,
+    "reason": "Manual activation"
+  }
+]
